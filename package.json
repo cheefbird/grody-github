@@ -31,7 +31,7 @@
     "@semantic-release/git": "11.0.1",
     "@sveltejs/vite-plugin-svelte": "7.3.2",
     "@testing-library/svelte": "5.4.2",
-    "@testing-library/user-event": "14.6.13",
+    "@testing-library/user-event": "14.6.15",
     "@tsconfig/svelte": "5.0.9",
     "@wxt-dev/module-svelte": "2.0.5",
     "conventional-changelog-conventionalcommits": "9.3.1",
