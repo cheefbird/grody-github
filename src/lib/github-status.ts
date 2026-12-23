@@ -1,10 +1,7 @@
 export type StatusIndicator = "none" | "minor" | "major" | "critical";
 
 export type IncidentStatus =
-  | "investigating"
-  | "identified"
-  | "monitoring"
-  | "resolved";
+  "investigating" | "identified" | "monitoring" | "resolved";
 
 export type ComponentStatus =
   | "degraded_performance"
